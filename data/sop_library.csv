@@ -1,0 +1,6 @@
+sop_id,title,category,version,owner,last_review_date,status,summary,key_steps
+SOP-101,Daily Pre-Trip Inspection,Operations,v2.3,Vehicle Ops,2026-03-15,Active,Required checks before every testing shift.,"Inspect vehicle exterior, confirm sensor cleanliness, verify devices, validate route assignment, confirm operator readiness."
+SOP-102,Clip Quality Standards,Quality,v1.8,QA Lead,2026-03-22,Active,"Defines pass, review, and fail criteria for collected clips.","Check video quality, metadata completeness, scenario usefulness, duplicate status, and recollection criteria."
+SOP-103,Incident Escalation Workflow,Safety,v3.1,Supervisor,2026-04-02,Active,"Incident handling, escalation ownership, and response expectations.","Log incident, assign severity, notify owner, document mitigation, confirm closure."
+SOP-104,Route Coverage Procedure,Operations,v2.0,Training Team,2026-02-28,Under Review,Defines how to hit route targets and verify scenario coverage.,"Confirm route plan, assign target scenarios, log completion, review gaps, schedule recollection if needed."
+SOP-105,Ride-Along Coaching Review,Coaching,v1.5,Training Team,2026-03-30,Active,Supervisor checklist for observing and coaching operators in the field.,"Observe checklist use, note quality gaps, review communication, give feedback, document action items."

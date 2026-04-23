@@ -1,0 +1,81 @@
+record_id,operator_name,supervisor,location,track,module_name,module_type,due_date,completion_date,status,score_pct,ride_along_required,sop_version,notes
+TR-5000,K. Singh,B. Rivera,Austin,Highway Merge,Ride-Along Coaching Review,Coaching,2026-03-31,2026-03-30,Completed,99.4,False,v1.9,Training record for ride-along coaching review.
+TR-5001,K. Singh,B. Rivera,Los Angeles,Night Validation,Passenger / Pedestrian Edge Cases,Scenario,2026-03-20,2026-03-18,Completed,98.5,True,v3.2,Training record for passenger / pedestrian edge cases.
+TR-5002,L. Rivera,A. Green,New York,Night Validation,Ride-Along Coaching Review,Coaching,2026-03-20,,Overdue,26.5,False,v2.7,Training record for ride-along coaching review.
+TR-5003,L. Rivera,C. Patel,Austin,Construction Route,Daily Pre-Trip Inspection,Operations,2026-03-27,,Overdue,30.5,False,v1.6,Training record for daily pre-trip inspection.
+TR-5004,R. Diaz,A. Green,Miami,Urban Density,Clip Quality Standards,Quality,2026-04-01,,In Progress,43.1,True,v1.2,Training record for clip quality standards.
+TR-5005,L. Rivera,B. Rivera,Miami,Night Validation,Passenger / Pedestrian Edge Cases,Scenario,2026-04-07,,In Progress,75.0,False,v3.6,Training record for passenger / pedestrian edge cases.
+TR-5006,K. Singh,C. Patel,Austin,Night Validation,Incident Escalation Workflow,Safety,2026-04-05,2026-04-04,Completed,84.1,False,v3.8,Training record for incident escalation workflow.
+TR-5007,J. Thomas,B. Rivera,Austin,Airport Loop,Disengagement Reporting,Safety,2026-03-27,2026-03-23,Completed,87.0,True,v1.1,Training record for disengagement reporting.
+TR-5008,J. Thomas,B. Rivera,Los Angeles,Night Validation,Clip Quality Standards,Quality,2026-04-21,2026-04-21,Completed,82.8,True,v2.7,Training record for clip quality standards.
+TR-5009,O. Jackson,C. Patel,New York,Construction Route,Route Coverage Procedure,Operations,2026-03-11,2026-03-10,Completed,94.0,True,v1.9,Training record for route coverage procedure.
+TR-5010,K. Singh,B. Rivera,Miami,Night Validation,Ride-Along Coaching Review,Coaching,2026-04-27,2026-04-25,Completed,86.8,False,v1.8,Training record for ride-along coaching review.
+TR-5011,S. Brown,B. Rivera,Miami,Airport Loop,Daily Pre-Trip Inspection,Operations,2026-03-24,,In Progress,79.8,True,v2.4,Training record for daily pre-trip inspection.
+TR-5012,J. Thomas,B. Rivera,Austin,Construction Route,Metadata and Session Tagging,Quality,2026-03-15,2026-03-13,Completed,99.5,True,v3.3,Training record for metadata and session tagging.
+TR-5013,L. Rivera,B. Rivera,Austin,Night Validation,Clip Quality Standards,Quality,2026-04-23,,Overdue,40.1,True,v2.6,Training record for clip quality standards.
+TR-5014,R. Diaz,B. Rivera,Miami,Construction Route,Daily Pre-Trip Inspection,Operations,2026-03-13,,Not Started,0.0,False,v2.3,Training record for daily pre-trip inspection.
+TR-5015,J. Thomas,D. Kim,Phoenix,Airport Loop,Incident Escalation Workflow,Safety,2026-04-20,,In Progress,72.9,True,v1.2,Training record for incident escalation workflow.
+TR-5016,K. Singh,C. Patel,Austin,Construction Route,Metadata and Session Tagging,Quality,2026-05-07,2026-05-06,Completed,83.6,False,v2.3,Training record for metadata and session tagging.
+TR-5017,K. Singh,C. Patel,Austin,Airport Loop,Route Coverage Procedure,Operations,2026-03-28,2026-03-24,Completed,85.3,False,v2.1,Training record for route coverage procedure.
+TR-5018,M. Chen,B. Rivera,Miami,Urban Density,Daily Pre-Trip Inspection,Operations,2026-02-23,2026-02-20,Completed,98.0,False,v3.6,Training record for daily pre-trip inspection.
+TR-5019,S. Brown,D. Kim,Austin,Airport Loop,Daily Pre-Trip Inspection,Operations,2026-04-08,2026-04-03,Completed,83.0,False,v3.8,Training record for daily pre-trip inspection.
+TR-5020,O. Jackson,C. Patel,Phoenix,Night Validation,Clip Quality Standards,Quality,2026-05-04,,In Progress,50.9,True,v1.6,Training record for clip quality standards.
+TR-5021,S. Brown,D. Kim,New York,Construction Route,Metadata and Session Tagging,Quality,2026-04-23,,In Progress,84.7,False,v2.9,Training record for metadata and session tagging.
+TR-5022,S. Brown,C. Patel,New York,Night Validation,Metadata and Session Tagging,Quality,2026-03-30,2026-03-30,Completed,78.0,False,v3.4,Training record for metadata and session tagging.
+TR-5023,P. Ahmed,C. Patel,Los Angeles,Construction Route,Passenger / Pedestrian Edge Cases,Scenario,2026-04-06,2026-04-04,Completed,98.9,False,v2.1,Training record for passenger / pedestrian edge cases.
+TR-5024,S. Brown,A. Green,Los Angeles,Urban Density,Route Coverage Procedure,Operations,2026-03-06,2026-03-02,Completed,85.7,False,v1.8,Training record for route coverage procedure.
+TR-5025,K. Singh,D. Kim,New York,Night Validation,Metadata and Session Tagging,Quality,2026-04-10,2026-04-06,Completed,95.4,True,v1.1,Training record for metadata and session tagging.
+TR-5026,J. Thomas,B. Rivera,New York,Urban Density,Daily Pre-Trip Inspection,Operations,2026-04-02,2026-04-02,Completed,94.6,False,v2.9,Training record for daily pre-trip inspection.
+TR-5027,M. Chen,C. Patel,New York,Construction Route,Incident Escalation Workflow,Safety,2026-04-22,2026-04-18,Completed,96.1,False,v3.5,Training record for incident escalation workflow.
+TR-5028,S. Brown,C. Patel,Phoenix,Highway Merge,Disengagement Reporting,Safety,2026-04-23,,In Progress,78.2,True,v3.5,Training record for disengagement reporting.
+TR-5029,M. Chen,B. Rivera,Austin,Airport Loop,Passenger / Pedestrian Edge Cases,Scenario,2026-03-13,2026-03-12,Completed,79.1,False,v1.1,Training record for passenger / pedestrian edge cases.
+TR-5030,R. Diaz,A. Green,Austin,Night Validation,Disengagement Reporting,Safety,2026-04-06,2026-04-04,Completed,84.8,True,v3.5,Training record for disengagement reporting.
+TR-5031,M. Chen,A. Green,Los Angeles,Urban Density,Daily Pre-Trip Inspection,Operations,2026-04-11,,Overdue,41.4,False,v2.1,Training record for daily pre-trip inspection.
+TR-5032,L. Rivera,D. Kim,Miami,Construction Route,Passenger / Pedestrian Edge Cases,Scenario,2026-03-24,2026-03-24,Completed,78.7,False,v2.7,Training record for passenger / pedestrian edge cases.
+TR-5033,L. Rivera,B. Rivera,New York,Urban Density,Passenger / Pedestrian Edge Cases,Scenario,2026-05-02,2026-04-29,Completed,90.0,False,v3.7,Training record for passenger / pedestrian edge cases.
+TR-5034,K. Singh,A. Green,Miami,Airport Loop,Disengagement Reporting,Safety,2026-05-01,,In Progress,47.0,False,v2.9,Training record for disengagement reporting.
+TR-5035,P. Ahmed,C. Patel,Phoenix,Construction Route,Passenger / Pedestrian Edge Cases,Scenario,2026-04-18,,In Progress,74.9,False,v1.3,Training record for passenger / pedestrian edge cases.
+TR-5036,R. Diaz,D. Kim,New York,Highway Merge,Metadata and Session Tagging,Quality,2026-05-02,2026-04-28,Completed,82.1,False,v2.8,Training record for metadata and session tagging.
+TR-5037,O. Jackson,D. Kim,Phoenix,Airport Loop,Passenger / Pedestrian Edge Cases,Scenario,2026-04-20,2026-04-15,Completed,85.3,False,v1.0,Training record for passenger / pedestrian edge cases.
+TR-5038,P. Ahmed,D. Kim,Miami,Construction Route,Daily Pre-Trip Inspection,Operations,2026-04-16,2026-04-13,Completed,95.9,False,v1.4,Training record for daily pre-trip inspection.
+TR-5039,O. Jackson,D. Kim,Phoenix,Highway Merge,Ride-Along Coaching Review,Coaching,2026-04-14,2026-04-14,Completed,96.7,False,v3.6,Training record for ride-along coaching review.
+TR-5040,J. Thomas,D. Kim,Phoenix,Night Validation,Ride-Along Coaching Review,Coaching,2026-04-07,,In Progress,83.9,False,v1.1,Training record for ride-along coaching review.
+TR-5041,M. Chen,D. Kim,Phoenix,Airport Loop,Daily Pre-Trip Inspection,Operations,2026-04-14,,In Progress,73.8,False,v3.3,Training record for daily pre-trip inspection.
+TR-5042,K. Singh,A. Green,New York,Construction Route,Clip Quality Standards,Quality,2026-03-12,,Not Started,0.0,False,v2.3,Training record for clip quality standards.
+TR-5043,L. Rivera,B. Rivera,Miami,Construction Route,Ride-Along Coaching Review,Coaching,2026-03-18,,Overdue,52.8,False,v3.6,Training record for ride-along coaching review.
+TR-5044,O. Jackson,D. Kim,Miami,Urban Density,Passenger / Pedestrian Edge Cases,Scenario,2026-03-16,2026-03-16,Completed,80.1,True,v1.3,Training record for passenger / pedestrian edge cases.
+TR-5045,L. Rivera,A. Green,New York,Construction Route,Daily Pre-Trip Inspection,Operations,2026-05-01,2026-04-28,Completed,82.6,False,v1.5,Training record for daily pre-trip inspection.
+TR-5046,M. Chen,D. Kim,Phoenix,Construction Route,Route Coverage Procedure,Operations,2026-04-13,2026-04-11,Completed,87.4,False,v3.8,Training record for route coverage procedure.
+TR-5047,P. Ahmed,B. Rivera,New York,Construction Route,Ride-Along Coaching Review,Coaching,2026-02-28,2026-02-23,Completed,82.6,False,v2.5,Training record for ride-along coaching review.
+TR-5048,R. Diaz,A. Green,Miami,Highway Merge,Disengagement Reporting,Safety,2026-04-17,2026-04-12,Completed,99.9,False,v1.8,Training record for disengagement reporting.
+TR-5049,L. Rivera,C. Patel,Miami,Construction Route,Clip Quality Standards,Quality,2026-05-02,,In Progress,40.9,False,v1.3,Training record for clip quality standards.
+TR-5050,J. Thomas,C. Patel,Los Angeles,Airport Loop,Incident Escalation Workflow,Safety,2026-03-02,2026-02-27,Completed,83.8,False,v1.9,Training record for incident escalation workflow.
+TR-5051,L. Rivera,C. Patel,New York,Construction Route,Incident Escalation Workflow,Safety,2026-03-26,,Not Started,0.0,True,v2.5,Training record for incident escalation workflow.
+TR-5052,R. Diaz,C. Patel,Phoenix,Urban Density,Route Coverage Procedure,Operations,2026-05-07,2026-05-07,Completed,99.5,False,v2.8,Training record for route coverage procedure.
+TR-5053,S. Brown,D. Kim,Phoenix,Urban Density,Disengagement Reporting,Safety,2026-03-24,2026-03-22,Completed,86.2,False,v1.8,Training record for disengagement reporting.
+TR-5054,O. Jackson,B. Rivera,Austin,Night Validation,Route Coverage Procedure,Operations,2026-02-22,,In Progress,79.6,False,v2.7,Training record for route coverage procedure.
+TR-5055,S. Brown,A. Green,Los Angeles,Construction Route,Clip Quality Standards,Quality,2026-04-22,,Not Started,0.0,False,v2.7,Training record for clip quality standards.
+TR-5056,L. Rivera,A. Green,New York,Airport Loop,Metadata and Session Tagging,Quality,2026-03-16,,Overdue,6.8,True,v3.5,Training record for metadata and session tagging.
+TR-5057,J. Thomas,B. Rivera,Los Angeles,Night Validation,Disengagement Reporting,Safety,2026-04-23,2026-04-23,Completed,95.8,False,v3.6,Training record for disengagement reporting.
+TR-5058,P. Ahmed,D. Kim,Phoenix,Night Validation,Incident Escalation Workflow,Safety,2026-04-13,2026-04-12,Completed,84.6,False,v2.2,Training record for incident escalation workflow.
+TR-5059,R. Diaz,B. Rivera,Los Angeles,Highway Merge,Ride-Along Coaching Review,Coaching,2026-03-21,,Not Started,0.0,True,v1.7,Training record for ride-along coaching review.
+TR-5060,L. Rivera,D. Kim,Miami,Airport Loop,Clip Quality Standards,Quality,2026-04-11,2026-04-10,Completed,85.1,False,v1.1,Training record for clip quality standards.
+TR-5061,M. Chen,C. Patel,Miami,Night Validation,Disengagement Reporting,Safety,2026-03-13,2026-03-11,Completed,88.8,False,v1.2,Training record for disengagement reporting.
+TR-5062,L. Rivera,B. Rivera,Los Angeles,Highway Merge,Route Coverage Procedure,Operations,2026-04-01,2026-03-29,Completed,82.9,False,v1.0,Training record for route coverage procedure.
+TR-5063,R. Diaz,D. Kim,New York,Highway Merge,Incident Escalation Workflow,Safety,2026-05-07,,Overdue,15.9,False,v1.6,Training record for incident escalation workflow.
+TR-5064,M. Chen,A. Green,Los Angeles,Airport Loop,Metadata and Session Tagging,Quality,2026-05-01,,In Progress,82.5,False,v2.8,Training record for metadata and session tagging.
+TR-5065,J. Thomas,D. Kim,New York,Highway Merge,Clip Quality Standards,Quality,2026-03-15,,Overdue,5.5,True,v2.6,Training record for clip quality standards.
+TR-5066,P. Ahmed,C. Patel,Miami,Night Validation,Incident Escalation Workflow,Safety,2026-05-07,,Overdue,9.7,False,v2.9,Training record for incident escalation workflow.
+TR-5067,P. Ahmed,A. Green,Miami,Airport Loop,Disengagement Reporting,Safety,2026-03-09,2026-03-06,Completed,81.8,False,v1.0,Training record for disengagement reporting.
+TR-5068,J. Thomas,A. Green,Austin,Construction Route,Passenger / Pedestrian Edge Cases,Scenario,2026-04-18,,Overdue,63.9,False,v3.3,Training record for passenger / pedestrian edge cases.
+TR-5069,O. Jackson,B. Rivera,Los Angeles,Night Validation,Clip Quality Standards,Quality,2026-05-07,,Not Started,0.0,False,v2.0,Training record for clip quality standards.
+TR-5070,K. Singh,B. Rivera,Los Angeles,Airport Loop,Daily Pre-Trip Inspection,Operations,2026-03-05,2026-03-03,Completed,86.3,False,v2.6,Training record for daily pre-trip inspection.
+TR-5071,M. Chen,D. Kim,New York,Urban Density,Passenger / Pedestrian Edge Cases,Scenario,2026-03-04,,Overdue,23.4,True,v2.4,Training record for passenger / pedestrian edge cases.
+TR-5072,S. Brown,A. Green,Austin,Construction Route,Disengagement Reporting,Safety,2026-04-20,,In Progress,72.2,False,v2.2,Training record for disengagement reporting.
+TR-5073,M. Chen,D. Kim,Miami,Urban Density,Disengagement Reporting,Safety,2026-04-03,,Not Started,0.0,False,v1.7,Training record for disengagement reporting.
+TR-5074,R. Diaz,D. Kim,Los Angeles,Construction Route,Clip Quality Standards,Quality,2026-04-14,2026-04-13,Completed,89.6,False,v2.7,Training record for clip quality standards.
+TR-5075,K. Singh,C. Patel,Phoenix,Night Validation,Daily Pre-Trip Inspection,Operations,2026-04-21,,Overdue,39.1,False,v3.8,Training record for daily pre-trip inspection.
+TR-5076,O. Jackson,C. Patel,Miami,Urban Density,Passenger / Pedestrian Edge Cases,Scenario,2026-03-14,,Not Started,0.0,False,v2.8,Training record for passenger / pedestrian edge cases.
+TR-5077,M. Chen,A. Green,Los Angeles,Night Validation,Daily Pre-Trip Inspection,Operations,2026-03-21,,In Progress,81.7,True,v1.8,Training record for daily pre-trip inspection.
+TR-5078,J. Thomas,B. Rivera,Phoenix,Night Validation,Incident Escalation Workflow,Safety,2026-04-17,,Overdue,28.9,False,v2.1,Training record for incident escalation workflow.
+TR-5079,S. Brown,A. Green,Los Angeles,Urban Density,Disengagement Reporting,Safety,2026-05-03,2026-04-28,Completed,80.1,False,v2.2,Training record for disengagement reporting.
